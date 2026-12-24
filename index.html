@@ -91,7 +91,9 @@ body{padding-bottom:104px}
 #waitlistForm button:disabled{opacity:.65;cursor:wait}
 .form-note{grid-column:1/-1;margin:0!important;font-size:13px!important;line-height:1.55!important;color:#9fb0ba!important}
 .success{border:1px solid rgba(185,216,197,.45);border-radius:14px;padding:16px 18px;line-height:1.55}
-@media(max-width:560px){#waitlistForm{grid-template-columns:1fr}#waitlistForm .full,#waitlistForm button,.form-note{grid-column:auto}}
+#waitlistForm label{min-width:0}
+#waitlistForm input[type=date]{min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}
+@media(max-width:560px){#waitlistForm{grid-template-columns:minmax(0,1fr)}#waitlistForm .full,#waitlistForm button,.form-note{grid-column:auto}}
 </style>
 </head>
 <body>
